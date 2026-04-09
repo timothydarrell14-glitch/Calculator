@@ -1,12 +1,12 @@
 let history = []
 
-function add(a, b){
-    let result = a + b
-    history.push({
+function add(a, b){                    // Created funciton for addition 
+    let result = a + b                 // Calculation
+    history.push({                     // Adds result to the history array 
         calculation: `${a} + ${b}`,
         result: `${result}`
     })
-    return result
+    return result                      // End of execution 
 }
 
 function multiply(a, b){
@@ -35,9 +35,3 @@ function subtract(a, b){
     })
     return result
 }
-
-console.log(add(4, 2))
-console.log(multiply(4, 2))
-console.log(divide(4, 2))
-console.log(subtract(4, 2))
-console.log(history)
